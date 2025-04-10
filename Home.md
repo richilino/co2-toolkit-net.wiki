@@ -1,1 +1,1 @@
-Welcome to the co2-toolkit-net wiki!
+Welcome to the CO2 Toolkit for .NET Documentation. Have a look at our [Quickstart Guide](https://github.com/richilino/co2-toolkit-net/wiki/Quickstart)!
